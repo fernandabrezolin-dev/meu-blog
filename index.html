@@ -185,3 +185,29 @@
                 <p>
                     Fique por dentro das novidades sobre HTML, CSS, JavaScript e muito mais 
                 </p>
+
+                <!--Botões de like (unidos do segundo código)-->
+                <divclass="Botoes-like">
+                 <button id="like-coração">     <span>0</span></button>
+                 <button id="like- joinha">0</span></button>
+                     </div
+                    </main>
+                </div>
+
+                <!--Rodapé-->
+                <footer>
+                    <p> 2026-blog da professora EstefanyPotmair| todos os direitos reservados</p>
+                </footer>
+
+                <!--Script para contagem de likes-->
+                <script>
+                    constbotoes= document.querySelectorALL('.botoes-like button');
+
+                    botoes.forEach(function(botao){
+                        botao.addEventListener('click', function(){constspan= botao.querySelector('span');
+                        span.textContent = parselnt(span.textContent,10)+ 1;
+                    });
+                });
+                </script>
+                </body>
+                </html>
